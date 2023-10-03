@@ -1,12 +1,12 @@
-## Component list
+# Component list
 
-# Drawable
-# Animation
-# Velocity
-# Position
-# Controllable
-# Life
-# Weapons / Attack Power
-# HurtBox
-# HitBox
-# Power
+## Drawable
+## Animation
+## Velocity
+## Position
+## Controllable
+## Life
+## Weapons / Attack Power
+## HurtBox
+## HitBox
+## Power
