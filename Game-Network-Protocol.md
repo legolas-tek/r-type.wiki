@@ -13,8 +13,10 @@ Each packet starts with a Packet Identifier: 0x01 for a state update, 0x02 for a
 
 ### State update
 
-| Packet Identifier: 0x01 | Tick Number (4-byte little endian unsigned integer) | Component data... |
-| - | - | - |
+| Packet Identifier: 0x01 | Current Tick Number (4-byte little endian unsigned integer) | Previous Tick Number (4-byte little endian unsigned integer) | Component data... |
+| - | - | - | - |
+
+Each state update is based on a previous state, and describes all differences from the last state. For the first state update, the "Previous Tick Number" will be zero, and all components will be sent.
 
 The component data is a concatenation of component states, in the following format:
 
