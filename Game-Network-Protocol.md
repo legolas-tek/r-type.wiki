@@ -18,8 +18,12 @@ Each packet starts with a Packet Identifier: 0x01 for a state update, 0x02 for a
 
 The component data is a concatenation of component states, in the following format:
 
-| Entity Number (4-byte little endian unsigned integer) | Component Identifier (1-byte unsigned integer) | Component value |
-| - | - | - |
+| Entity Number (4-byte little endian unsigned integer) | Component Identifier (1-byte unsigned integer) | Update Type (1 byte) | Component value |
+| - | - | - | - |
+
+The update type is :
+- 0x00 if the component was removed, in which case there is no component value
+- 0x01 if the component was created or updated
 
 The component value depends on the type of component. Each component is a structure, and the component value is the serialization of that structure.
 
