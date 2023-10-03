@@ -5,7 +5,7 @@ The purpose of this entity is to represent the scenery of the game, it can be an
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - [Animation ](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)? Velocity
+    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)? [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
 - Systems:
     - Draw
@@ -18,7 +18,7 @@ It will also be rendered and animated.
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
-    - Velocity
+    - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - Controllable
     - Life
@@ -38,7 +38,7 @@ This entity represent an enemy for the player in the game, it will be able to mo
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
-    - Velocity
+    - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - Life
     - HurtBox
@@ -57,7 +57,7 @@ This entity represent the projectiles which can be shot or thrown by the player 
 - Components:
     - HitBox
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
-    - Velocity
+    - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - Power
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animate
