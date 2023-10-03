@@ -1,5 +1,3 @@
-# Lobby Protocol
-
 The lobby is the stage where people can join the game, before it starts. The lobby uses TCP. The protocol informs the players of when other players joins.
 
 ### Format
