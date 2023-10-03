@@ -13,35 +13,40 @@ In the following protocol, a "packet" will not be a single TCP packet. They may 
 ### Packets
 
 #### Join Request (Client -> Server)
-Packet Identifier: 0x01
+**Packet Identifier**: 0x01
+**Associated Data**: Player Name
 
 A new client wants to join the game. The associated data is the player name, as a Pascal String with an 8-bits length.
 
 #### Joined Successfully (Server -> Client)
-Packet Identifier: 0x01
+**Packet Identifier**: 0x01
+**Associated Data**: Player Number
 
 The join request was accepted. The associated data is an 8-bit integer with your player number.
 Packets with identifier 0x02 will be sent to the client for each player already connected, including yourself.
 
 #### New player (Server -> Client)
-Packet Identifier: 0x02
+**Packet Identifier**: 0x02
+**Associated Data**: Player Number, Player Name
 
 A player has been added to the list of players.  
 The associated data is a player number as an 8-bit integer, followed by the player name a Pascal String with an 8-bits length.
 
 #### Start Request (Client -> Server)
-Packet Identifier: 0x08
+**Packet Identifier**: 0x08
+**Associated Data**: None
 
 A player wants to start the game.
-No associated data.
 
 #### Game starts (Server -> Client)
-Packet Identifier: 0x08
+**Packet Identifier**: 0x08
+**Associated Data**: None
 
-The game is starting now. Communications will switch to the Game protocol. No associated data.
+The game is starting now. Communications will switch to the Game protocol.
 
 #### Error (Server -> Client)
-Packet Identifier: 0xFE
+**Packet Identifier**: 0xFE
+**Associated Data**: Error message
 
 The last request was refused. Usually because the maximum amount of players has been reached for a join.
 
