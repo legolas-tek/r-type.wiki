@@ -4,7 +4,7 @@
 The purpose of this entity is to represent the scenery of the game, it can be animated and rendered.
 
 - Components:
-    - Drawable
+    - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animation ? Velocity
     - Position
 - Systems:
@@ -16,7 +16,7 @@ This entity represent the player in the game. It will react to the user inputs t
 It will also be rendered and animated.
 
 - Components:
-    - Drawable
+    - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animation
     - Velocity
     - Position
@@ -36,7 +36,7 @@ It will also be rendered and animated.
 This entity represent an enemy for the player in the game, it will be able to move toward the player and deal damage in case of collision. It has health points and is vulnerable to player shots. It is also rendered and animated.
 
 - Components:
-    - Drawable
+    - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animation
     - Velocity
     - Position
@@ -59,7 +59,7 @@ This entity represent the projectiles which can be shot or thrown by the player 
     - Position
     - Velocity
     - Power
-    - Drawable
+    - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animate
     - Life ? HurtBox ?
 - Systems:
