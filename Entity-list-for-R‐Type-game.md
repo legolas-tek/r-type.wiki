@@ -21,7 +21,7 @@ It will also be rendered and animated.
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - [Controllable](https://github.com/legolas-tek/r-type/wiki/Component-list#controllable)
-    - Life
+    - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life)
     - Weapons / Attack Power
     - HurtBox
 - Systems:
@@ -40,7 +40,7 @@ This entity represent an enemy for the player in the game, it will be able to mo
     - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
-    - Life
+    - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life)
     - HurtBox
     - HitBox
     - Weapons ?
@@ -61,7 +61,7 @@ This entity represent the projectiles which can be shot or thrown by the player 
     - Power
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animate
-    - Life ? HurtBox ?
+    - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life) ? HurtBox ?
 - Systems:
     - Draw
     - Animate
