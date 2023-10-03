@@ -5,7 +5,7 @@ The purpose of this entity is to represent the scenery of the game, it can be an
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - Animation ? Velocity
+    - [Animation ](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)? Velocity
     - Position
 - Systems:
     - Draw
@@ -17,7 +17,7 @@ It will also be rendered and animated.
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - Animation
+    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - Velocity
     - Position
     - Controllable
@@ -37,7 +37,7 @@ This entity represent an enemy for the player in the game, it will be able to mo
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - Animation
+    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - Velocity
     - Position
     - Life
