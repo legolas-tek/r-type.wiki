@@ -52,6 +52,17 @@ The last request was refused. Usually because the maximum amount of players has 
 
 The associated data is a user-facing error message in English, as a Pascal String with an 8-bits length.
 
+### Example Communication
+
+-> 0x01 0x03 'U' 'w' 'U' # User 'UwU' wants to Join 
+<- 0x01 0x02 # Join OK, player ID is 2  
+<- 0x02 0x01 0x05 'Pizza' # First player is Pizza  
+<- 0x02 0x02 0x03 'UwU' # Second player is UwU  
+... later  
+<- 0x02 0x03 0x02 'No' # Third player is No  
+-> 0x08 # Start  
+<- 0x08 # Start OK
+
 ## Game
 
 The protocol uses UDP. 
