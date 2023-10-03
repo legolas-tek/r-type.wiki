@@ -5,7 +5,7 @@ The purpose of this entity is to represent the scenery of the game, it can be an
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)? [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
+    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation) ? [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
 - Systems:
     - Draw
@@ -20,7 +20,7 @@ It will also be rendered and animated.
     - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
-    - Controllable
+    - [Controllable](https://github.com/legolas-tek/r-type/wiki/Component-list#controllable)
     - Life
     - Weapons / Attack Power
     - HurtBox
