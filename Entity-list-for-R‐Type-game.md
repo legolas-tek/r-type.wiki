@@ -1,7 +1,7 @@
 # Entity list for R‐Type game
 
 ## Background Entity
-Cette entité a pour but de représenter le décor du jeux avec des parallax, et pourra donc être animé et dessiné.
+The purpose of this entity is to represent the scenery of the game, it can be animated and rendered.
 
 - Components:
     - Drawable
@@ -12,8 +12,8 @@ Cette entité a pour but de représenter le décor du jeux avec des parallax, et
     - Animate Sprite ? Velocity ?
 
 ## Player Entity
-Cette entité a pour but de représenter le joueur dans le jeu. Il réagira aux inputs et sera par conséquent déplacé, dessiné, animé en fonction de cela.
-Il pourra donc recevoir des dégats et attaquer ces ennemis en utilisant des entités projectiles.
+This entity represent the player in the game. It will react to the user inputs to move in the scene and attack enemies. This entity will be able to receive damage from enemies, dropping it's life by x (attack power).
+It will also be rendered and animated.
 
 - Components:
     - Drawable
@@ -33,8 +33,7 @@ Il pourra donc recevoir des dégats et attaquer ces ennemis en utilisant des ent
     - Attack
 
 ## Enemy Entity
-Cette entité a pour but de représenter un ennemi du joueur dans le jeu, il pourra se déplacer vers le joueur et lui infliger des dégâts en cas de collision.
-Il a des points de vie et est sensible aux attaques du joueur.
+This entity represent an enemy for the player in the game, it will be able to move toward the player and deal damage in case of collision. It has health points and is vulnerable to player shots. It is also rendered and animated.
 
 - Components:
     - Drawable
@@ -53,7 +52,8 @@ Il a des points de vie et est sensible aux attaques du joueur.
     - Attack ?
 
 ## Projectiles Entity
-Cette entité a pour but d'être une attaque donnée par un joueur ou un ennemi. Il peut se déplacer, être déssiné ou être animé. Il a aussi une puissance pour le nombre de dégats donnés.
+This entity represent the projectiles which can be shot or thrown by the player or by an enemy (not implemented yet for the enemies). It can move on the scene and deal damage to targets it hits depending on it's fire power. It is rendered and animated.
+
 - Components:
     - HitBox
     - Position
