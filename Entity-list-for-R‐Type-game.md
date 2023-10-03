@@ -58,10 +58,10 @@ This entity represent the projectiles which can be shot or thrown by the player 
     - [HitBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hitbox)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
-    - Power
+    - [Power](https://github.com/legolas-tek/r-type/wiki/Component-list#power)
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
     - Animate
-    - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life) ? HurtBox ?
+    - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life) ? [HurtBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hurtbox) ?
 - Systems:
     - Draw
     - Animate
