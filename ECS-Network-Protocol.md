@@ -1,0 +1,52 @@
+# ECS Network Protocol
+
+## Lobby
+
+The lobby is the stage where people can join the game, before it starts. The lobby uses TCP. The protocol informs the players of when other players joins.
+
+### Format
+
+The packet contains a packet identifier first, followed by the packet information, if applicable. The packet identifier is sent in binary, using a 8-bits unsigned integer.
+
+In the following protocol, a "packet" will not be a single TCP packet. They may be grouped in a single TCP packet, or split.
+
+### Packets
+
+#### Join Request (Client -> Server)
+Packet Identifier: 0x01
+
+A new client wants to join the game. The associated data is the player name, as a Pascal String with an 8-bits length.
+
+#### Joined Successfully (Server -> Client)
+Packet Identifier: 0x01
+
+The join request was accepted. The associated data is an 8-bit integer with your player number.
+Packets with identifier 0x02 will be sent to the client for each player already connected, including yourself.
+
+#### New player (Server -> Client)
+Packet Identifier: 0x02
+
+A player has been added to the list of players.  
+The associated data is a player number as an 8-bit integer, followed by the player name a Pascal String with an 8-bits length.
+
+#### Start Request (Client -> Server)
+Packet Identifier: 0x08
+
+A player wants to start the game.
+No associated data.
+
+#### Game starts (Server -> Client)
+Packet Identifier: 0x08
+
+The game is starting now. Communications will switch to the Game protocol. No associated data.
+
+#### Error (Server -> Client)
+Packet Identifier: 0xFE
+
+The last request was refused. Usually because the maximum amount of players has been reached for a join.
+
+The associated data is a user-facing error message in English, as a Pascal String with an 8-bits length.
+
+## Game
+
+The protocol uses UDP. 
