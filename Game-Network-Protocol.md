@@ -1,1 +1,38 @@
 The game is the stage where multiple users are playing, on a same game server. The protocol uses UDP. The protocol is designed in a way where packets can be lost while the game remains playable.
+
+## Packet types
+
+- State update
+- Acknowledgment (ACK)
+
+## Packets
+
+Each packet refers to a single UDP packet.
+
+Each packet starts with a Packet Identifier: 0x01 for a state update, 0x02 for an ACK.
+
+### State update
+
+| Packet Identifier: 0x01 | Tick Number (4-byte little endian unsigned integer) | Component data... |
+| - | - | - |
+
+The component data is a concatenation of component states, in the following format:
+
+| Entity Number (4-byte little endian unsigned integer) | Component Identifier (1-byte unsigned integer) | Component value |
+| - | - | - |
+
+The component value depends on the type of component. Each component is a structure, and the component value is the serialization of that structure.
+
+Example For a Position Component:
+
+| Entity Number: 0x00000001 | Component Identifier: 0x01 | X (Float): 0.0 | Y (Float): 120.0 |
+| - | - | - | - |
+
+Note that the exact identifier of the component depends on the game. The game will register all the components it needs, including custom components, and they will each get their own ID.
+
+### ACK
+
+| Packet Identifier: 0x02 | Tick Number (4-byte little endian unsigned integer) |
+| - | - |
+
+The tick number is the tick number of the state update that was successfully received.
