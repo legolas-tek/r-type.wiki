@@ -1,6 +1,4 @@
-# ECS Network Protocol
-
-## Lobby
+# Lobby Protocol
 
 The lobby is the stage where people can join the game, before it starts. The lobby uses TCP. The protocol informs the players of when other players joins.
 
@@ -62,9 +60,3 @@ The associated data is a user-facing error message in English, as a Pascal Strin
 <- 0x02 0x03 0x02 'No' # Third player is No  
 -> 0x08 # Start  
 <- 0x08 # Start OK
-
-## Game
-
-The game is the stage where multiple users are playing, on a same game server. The protocol uses UDP. The protocol is designed in a way where packets can be lost while the game remains playable.
-
-### 
