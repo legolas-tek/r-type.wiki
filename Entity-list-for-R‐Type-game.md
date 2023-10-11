@@ -5,7 +5,7 @@ The purpose of this entity is to represent the scenery of the game, it can be an
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation) ? [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
+    - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity) ?
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
 
 ## Player
@@ -14,31 +14,28 @@ It will also be rendered and animated.
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - [Controllable](https://github.com/legolas-tek/r-type/wiki/Component-list#controllable)
     - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life)
     - Charge
-    - [HitBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hitbox)
+    - [Collision](https://github.com/legolas-tek/r-type/wiki/Component-list#collision)
 
 ## Enemy
 This entity represent an enemy for the player in the game, it will be able to move toward the player and deal damage in case of collision. It has health points and is vulnerable to player shots. It is also rendered and animated.
 
 - Components:
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - [Animation](https://github.com/legolas-tek/r-type/wiki/Component-list#animation)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - [Life](https://github.com/legolas-tek/r-type/wiki/Component-list#life)
-    - [HitBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hitbox)
+    - [Collision](https://github.com/legolas-tek/r-type/wiki/Component-list#collision)
 
 ## Projectiles
-This entity represent the projectiles which can be shot or thrown by the player or by an enemy (not implemented yet for the enemies). It can move on the scene and deal damage to targets it hits depending on its firepower. It is rendered and animated.
+This entity represent the projectiles which can be shot or thrown by the player or by an enemy . It can move on the scene and deal damage to targets it hits depending on its firepower. It is rendered and animated.
 
 - Components:
-    - [HurtBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hurtbox)
+    - [HitBox](https://github.com/legolas-tek/r-type/wiki/Component-list#hitbox)
     - [Position](https://github.com/legolas-tek/r-type/wiki/Component-list#position)
     - [Velocity](https://github.com/legolas-tek/r-type/wiki/Component-list#velocity)
     - [Drawable](https://github.com/legolas-tek/r-type/wiki/Component-list#drawable)
-    - Animation ?
