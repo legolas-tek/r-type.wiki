@@ -19,6 +19,9 @@ A new client wants to join the game. The associated data is the player name, as 
 **Associated Data**: Player Number, Player Hash
 
 The join request was accepted. The associated data is an 8-bit integer with your player number, followed by a secret 64-bit player hash uniquely identifying you.
+
+The Player Hash must be kept and used for the Game Protocol. The Player Number may be used by the game.
+
 Packets with identifier 0x02 will be sent to the client for each player already connected, including yourself.
 
 #### New player (Server -> Client)
@@ -51,7 +54,7 @@ The associated data is a user-facing error message in English, as a Pascal Strin
 ### Example Communication
 
 -> 0x01 0x03 'U' 'w' 'U' # User 'UwU' wants to Join 
-<- 0x01 0x02 # Join OK, player ID is 2  
+<- 0x01 0x02 0x34 0x48 0x94 0x2f 0x5e 0x02 0xea 0x69 # Join OK, player ID is 2  
 <- 0x02 0x01 0x05 'Pizza' # First player is Pizza  
 <- 0x02 0x02 0x03 'UwU' # Second player is UwU  
 ... later  
