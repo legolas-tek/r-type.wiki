@@ -13,8 +13,8 @@ Each packet starts with a Packet Identifier: 0x01 for a state update, 0x02 for a
 
 ### State update
 
-| Packet Identifier: 0x01 | Current Tick Number (4-byte little endian unsigned integer) | Previous Tick Number (4-byte little endian unsigned integer) | Component data... |
-| - | - | - | - |
+| Player Hash (64 bits) | Packet Identifier: 0x01 | Current Tick Number (4-byte little endian unsigned integer) | Previous Tick Number (4-byte little endian unsigned integer) | Component data... |
+| - | - | - | - | - |
 
 Each state update is based on a previous state, and describes all differences from the last state. For the first state update, the "Previous Tick Number" will be zero, and all components will be sent.
 
@@ -38,7 +38,7 @@ Note that the exact identifier of the component depends on the game. The game wi
 
 ### ACK
 
-| Packet Identifier: 0x02 | Tick Number (4-byte little endian unsigned integer) |
-| - | - |
+| Player Hash (64 bits) | Packet Identifier: 0x02 | Tick Number (4-byte little endian unsigned integer) |
+| - | - | - |
 
 The tick number is the tick number of the state update that was successfully received.
