@@ -16,9 +16,9 @@ A new client wants to join the game. The associated data is the player name, as 
 
 #### Joined Successfully (Server -> Client)
 **Packet Identifier**: 0x01  
-**Associated Data**: Player Number
+**Associated Data**: Player Number, Player Hash
 
-The join request was accepted. The associated data is an 8-bit integer with your player number.
+The join request was accepted. The associated data is an 8-bit integer with your player number, followed by a secret 64-bit player hash uniquely identifying you.
 Packets with identifier 0x02 will be sent to the client for each player already connected, including yourself.
 
 #### New player (Server -> Client)
