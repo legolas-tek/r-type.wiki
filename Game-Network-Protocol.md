@@ -5,6 +5,13 @@ The game is the stage where multiple users are playing, on a same game server. T
 - State update
 - Acknowledgment (ACK)
 
+## Definitions
+
+- Player Hash: A player hash is an unique random identifier given to a player. It is unique among all players on a server, and is used to securely identify the player. It is assigned to the player in the [Lobby Protocol](https://github.com/legolas-tek/r-type/wiki/Lobby-Network-Protocol)
+- Packet Identifier: An identfier for a packet type: 0x01 for a state update, 0x02 for an ACK
+- Tick Number: A number, which increases at each tick. It may increase by more than one between each packet, but it will always increase.
+- Component Identifier: A number, which specifies which component is being updated. Each component will be assigned a number by the game, starting at 0 and incremented by one for each component registered in the `IGame::registerAllComponents` function.
+
 ## Packets
 
 Each packet refers to a single UDP packet.
@@ -18,12 +25,12 @@ Each packet starts with a Packet Identifier: 0x01 for a state update, 0x02 for a
 
 Each state update is based on a previous state, and describes all differences from the last state. For the first state update, the "Previous Tick Number" will be zero, and all components will be sent.
 
-The component data is a concatenation of component states, in the following format:
+The **component data** is a concatenation of component states, in the following format:
 
 | Entity Number (4-byte little endian unsigned integer) | Component Identifier (1-byte unsigned integer) | Update Type (1 byte) | Component value |
 | - | - | - | - |
 
-The update type is :
+The **update type** is :
 - 0x00 if the component was removed, in which case there is no component value
 - 0x01 if the component was created or updated
 
