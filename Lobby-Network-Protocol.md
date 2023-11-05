@@ -31,6 +31,22 @@ Packets with identifier 0x02 will be sent to the client for each player already 
 A player has been added to the list of players.  
 The associated data is a player number as an 8-bit integer, followed by the player name a Pascal String with an 8-bits length.
 
+#### Spectate Request (Client -> Server)
+**Packet Identifier**: 0x03  
+**Associated Data**: None
+
+A new client wants to spectate the game. The client will just receive all events in the game without being able to interact.
+
+#### Joined as Spectator Successfully (Server -> Client)
+**Packet Identifier**: 0x03  
+**Associated Data**: Player Hash
+
+The spectate request was accepted. The associated data is a secret 64-bit player hash uniquely identifying you.
+
+The Player Hash must be kept and used for the Game Protocol. There is no Player Number as the client is not a player.
+
+Packets with identifier 0x02 will be sent to the client for each player connected.
+
 #### Start Request (Client -> Server)
 **Packet Identifier**: 0x08  
 **Associated Data**: None
