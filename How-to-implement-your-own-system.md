@@ -18,7 +18,8 @@ As you can see, this abstract class has one method which is an overload of the o
 We can use this abstract class as we want to store references to sparseArrays, the eventQueue(see eventQueue) or to the whole registry.
 Here's an example system that allows to print positions and velocities updates in the error output:
 
-`#include "ISystem.hpp"
+```
+#include "ISystem.hpp"
 
 #include "SparseArray.hpp"
 
@@ -51,7 +52,8 @@ public:
                            << " } " << std ::endl;
             }
         }
-    }`
+    }
+```
 
 In this example we store references to a sparseArray of Position and Velocity Components. This will allow us to iterate on every existing Position and Velocity components actually registered in our registry to print the values they contains. The logic is indeed overloaded in the operator() and will be run at each ticks. This system can be added to the registry using the add_system method from the registry we've seen sooner:
 
