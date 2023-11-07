@@ -59,4 +59,4 @@ In this example we store references to a sparseArray of Position and Velocity Co
 
 The get_components method is a templated method that returns a reference to a sparseArray if it is already registered in the registry using the register_component method(see Components). You can also access to the eventQueue using the public variable events stored in the registry.
 
-It is recommended to check how works our generics systems before creating your owns. Note that you are also supposed to register our generics systems yourself in the registry if you want to use them.
+It is recommended to check how works our generics systems before creating your owns. Note that you are also supposed to register our generics systems yourself in the registry if you want to use them, but a bad understanding of our systems would lead your systems to have conflicts with those, check how we use the events we already created and take advantage of them.
