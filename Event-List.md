@@ -85,39 +85,91 @@ Signifies the infliction of damage upon an entity.
 
 ### Death Event
 
-- **Description:** Indicates the death or destruction of an entity.
-- **Inherits:** `IEvent`
-- **Attributes:** `engine::Entity entity`
-- **Constructor:** `Death(engine::Entity entity)`
-- **Method:** `void dump(std::ostream&) const override`
+**Description:**  
+Indicateur de la mort ou de la destruction d'une entité.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `engine::Entity entity`
+
+**Constructor:**  
+- `Death(engine::Entity entity)`
+
+**Method:**  
+- `void dump(std::ostream&) const override`
+
+---
 
 ### EndGame Event
 
-- **Description:** Represents the end of the game, either in victory or defeat.
-- **Inherits:** `IEvent`
-- **Attributes:** `bool win`
-- **Constructor:** `EndGame(bool win)`
-- **Method:** `void dump(std::ostream&) const override`
+**Description:**  
+Représente la fin du jeu, que ce soit en victoire ou en défaite.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `bool win`
+
+**Constructor:**  
+- `EndGame(bool win)`
+
+**Method:**  
+- `void dump(std::ostream&) const override`
+
+---
 
 ### FinalBoss Event
 
-- **Description:** Signifies the appearance or interaction with the final boss entity.
-- **Inherits:** `IEvent`
-- **Attributes:** `engine::Entity entity`
-- **Constructor:** `FinalBoss(engine::Entity entity)`
-- **Method:** `void dump(std::ostream&) const override`
+**Description:**  
+Signale l'apparition ou l'interaction avec l'entité du boss final.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `engine::Entity entity`
+
+**Constructor:**  
+- `FinalBoss(engine::Entity entity)`
+
+**Method:**  
+- `void dump(std::ostream&) const override`
+
+---
 
 ### Key Event
 
-- **Description:** Represents a key press event.
-- **Inherits:** `IEvent`
-- **Attributes:** `int key`
-- **Constructor:** `Key(int key)`
+**Description:**  
+Représente un événement de pression de touche.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `int key`
+
+**Constructor:**  
+- `Key(int key)`
+
+---
 
 ### Mouse Event
 
-- **Description:** Indicates a mouse-related event.
-- **Inherits:** `IEvent`
-- **Attributes:** `float x`, `float y`, `MouseEventType type`
-- **Constructor:** `Mouse(float x, float y, MouseEventType type)`
-- **Method:** `void dump(std::ostream&) const override`
+**Description:**  
+Indique un événement lié à la souris.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `float x`, `float y`, `MouseEventType type`
+
+**Constructor:**  
+- `Mouse(float x, float y, MouseEventType type)`
+
+**Method:**  
+- `void dump(std::ostream&) const override`
+
