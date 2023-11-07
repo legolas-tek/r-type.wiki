@@ -17,6 +17,7 @@ As you can see, this abstract class has one method which is an overload of the o
 
 We can use this abstract class as we want to store references to sparseArrays, the eventQueue(see eventQueue) or to the whole registry.
 Here's an example system that allows to print positions and velocities updates in the error output:
+
 `#include "ISystem.hpp"
 
 #include "SparseArray.hpp"
@@ -57,6 +58,7 @@ In this example we store references to a sparseArray of Position and Velocity Co
         registry.get_components<Component::Position>(),
         registry.get_components<Component::Velocity>()
     );`
+
 The get_components method is a templated method that returns a reference to a sparseArray if it is already registered in the registry using the register_component method(see Components). You can also access to the eventQueue using the public variable events stored in the registry.
 
 It is recommended to check how works our generics systems before creating your owns. Note that you are also supposed to register our generics systems yourself in the registry if you want to use them.
