@@ -66,31 +66,10 @@ Indicates a collision between two entities.
 
 ---
 
-### Damage Event
-
-**Description:**  
-Signifies the infliction of damage upon an entity.
-
-**Inherits:**  
-- `IEvent`
-
-**Attributes:**  
-- `engine::Entity entity`: The affected entity.
-- `int damages`: The inflicted damage.
-
-**Constructor:**  
-- `Damage(engine::Entity, int)`: Constructs a `Damage` event.
-
-**Methods:**  
-- `void dump(std::ostream &) const override;`  
-  Dumps the 'Damage' event details for debugging.
-
----
-
 ### Death Event
 
 **Description:**  
-Indicateur de la mort ou de la destruction d'une entité.
+Indicates the death or destruction of an entity.
 
 **Inherits:**  
 - `IEvent`
@@ -109,7 +88,7 @@ Indicateur de la mort ou de la destruction d'une entité.
 ### EndGame Event
 
 **Description:**  
-Représente la fin du jeu, que ce soit en victoire ou en défaite.
+Represents the end of the game, either in victory or defeat.
 
 **Inherits:**  
 - `IEvent`
@@ -128,7 +107,7 @@ Représente la fin du jeu, que ce soit en victoire ou en défaite.
 ### FinalBoss Event
 
 **Description:**  
-Signale l'apparition ou l'interaction avec l'entité du boss final.
+Signifies the appearance or interaction with the final boss entity.
 
 **Inherits:**  
 - `IEvent`
@@ -147,7 +126,7 @@ Signale l'apparition ou l'interaction avec l'entité du boss final.
 ### Key Event
 
 **Description:**  
-Représente un événement de pression de touche.
+Represents a key press event.
 
 **Inherits:**  
 - `IEvent`
@@ -163,7 +142,7 @@ Représente un événement de pression de touche.
 ### Mouse Event
 
 **Description:**  
-Indique un événement lié à la souris.
+Indicates a mouse-related event.
 
 **Inherits:**  
 - `IEvent`
@@ -176,4 +155,3 @@ Indique un événement lié à la souris.
 
 **Method:**  
 - `void dump(std::ostream&) const override`
-
