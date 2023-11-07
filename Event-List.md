@@ -1,0 +1,30 @@
+# Event List
+
+This page provides an overview of various events used within our system. Events are essential building blocks for defining the attributes and behaviors of entities within our application or game.
+
+### IEvent
+
+The `IEvent` interface provides a base structure for event handling within the system.
+
+#### Methods
+
+- `virtual ~IEvent() = default;`
+
+  Destructor for the `IEvent` interface.
+
+- `virtual void dump(std::ostream&) const;`
+
+  Dumps the event to an output stream for debugging purposes.
+
+  By default, it outputs the mangled name of the class to the provided output stream.
+
+  **Parameters:**
+  - `stream`: The output stream to which the event information is to be dumped.
+
+  **Behavior:**
+  - The `dump` method is designed for debugging purposes and allows an event to output information to a provided output stream. By default, it outputs the mangled name of the class. Implementations of this method in derived classes can provide specific details for debugging the events.
+  
+  **Note:**
+  - The `dump` method should be overridden in derived classes to output specific event information for debugging purposes.
+
+The `IEvent` interface acts as a base for events, defining a method for outputting event information for debugging purposes. This provides a uniform way to inspect events in a system. Classes implementing this interface should override the `dump` method to output specific event details for effective debugging.
