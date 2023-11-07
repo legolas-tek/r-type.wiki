@@ -54,6 +54,7 @@ public:
     }`
 
 In this example we store references to a sparseArray of Position and Velocity Components. This will allow us to iterate on every existing Position and Velocity components actually registered in our registry to print the values they contains. The logic is indeed overloaded in the operator() and will be run at each ticks. This system can be added to the registry using the add_system method from the registry we've seen sooner:
+
 `    registry.add_system<System::Logging>(
         registry.get_components<Component::Position>(),
         registry.get_components<Component::Velocity>()
