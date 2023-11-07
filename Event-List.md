@@ -29,6 +29,8 @@ The `IEvent` interface provides a base structure for event handling within the s
 
 The `IEvent` interface acts as a base for events, defining a method for outputting event information for debugging purposes. This provides a uniform way to inspect events in a system. Classes implementing this interface should override the `dump` method to output specific event details for effective debugging.
 
+---
+
 ### Close Event
 
 **Description:**  
@@ -82,6 +84,8 @@ Signifies the infliction of damage upon an entity.
 **Methods:**  
 - `void dump(std::ostream &) const override;`  
   Dumps the 'Damage' event details for debugging.
+
+---
 
 ### Death Event
 
