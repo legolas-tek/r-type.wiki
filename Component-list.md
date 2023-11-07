@@ -161,6 +161,38 @@ The `Position` component defines the spatial location of an entity within the wo
   - `_y`: The y-coordinate of the position.
   - `_z`: The z-coordinate of the position.
 
+## RestartOnClick
+
+This component lets us know if the game is restarted when we click on it.
+
+- **Variables:**
+  - No variables.
+
+## ScoreOnDeath
+
+This component lets us know the score at death.
+
+- **Variables:**
+  - `score`: the score.
+
+## Solid
+
+The `Solid` component enables an entity to be solid and reject other entities.
+
+- **Variables:**
+  - No variables
+
+## Text
+
+The `Text` component manages text data for various purposes within a component-based system.
+
+- **Variables:**
+  - `_text`: The stored text data.
+  - `_font`: The font used for rendering the text.
+  - `_size`: The size of the text.
+  - `_spacing`: The spacing of the text.
+  - `_color`: The color of the text in AABBGGRR format.
+
 ## Velocity
 
 The `Velocity` component represents the speed and direction of an entity's movement. It stores the velocity in both the horizontal (x) and vertical (y) axes.
