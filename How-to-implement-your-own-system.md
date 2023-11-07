@@ -18,7 +18,7 @@ As you can see, this abstract class has one method which is an overload of the o
 We can use this abstract class as we want to store references to sparseArrays, the eventQueue(see eventQueue) or to the whole registry.
 Here's an example system that allows to print positions and velocities updates in the error output:
 
-```
+```c++
 #include "ISystem.hpp"
 
 #include "SparseArray.hpp"
