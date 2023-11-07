@@ -28,3 +28,57 @@ The `IEvent` interface provides a base structure for event handling within the s
   - The `dump` method should be overridden in derived classes to output specific event information for debugging purposes.
 
 The `IEvent` interface acts as a base for events, defining a method for outputting event information for debugging purposes. This provides a uniform way to inspect events in a system. Classes implementing this interface should override the `dump` method to output specific event details for effective debugging.
+
+### Close Event
+
+**Description:**  
+Represents the closure or termination of a process or action.
+
+**Inherits:**  
+- `IEvent`
+
+**Methods:**  
+- `void dump(std::ostream &) const override;`  
+  Dumps the 'Close' event details for debugging.
+
+---
+
+### Collision Event
+
+**Description:**  
+Indicates a collision between two entities.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `engine::Entity entity`: The first entity involved.
+- `engine::Entity secondEntity`: The second entity involved.
+
+**Constructor:**  
+- `Collision(engine::Entity, engine::Entity)`: Constructs a `Collision` event.
+
+**Methods:**  
+- `void dump(std::ostream &) const override;`  
+  Dumps the 'Collision' event details for debugging.
+
+---
+
+### Damage Event
+
+**Description:**  
+Signifies the infliction of damage upon an entity.
+
+**Inherits:**  
+- `IEvent`
+
+**Attributes:**  
+- `engine::Entity entity`: The affected entity.
+- `int damages`: The inflicted damage.
+
+**Constructor:**  
+- `Damage(engine::Entity, int)`: Constructs a `Damage` event.
+
+**Methods:**  
+- `void dump(std::ostream &) const override;`  
+  Dumps the 'Damage' event details for debugging.
